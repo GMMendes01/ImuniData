@@ -1,0 +1,6 @@
+com\imunidata\backend\service\RegistroVacinacaoService.class
+com\imunidata\backend\model\RegistroVacinacao.class
+com\imunidata\backend\BackendApplication.class
+com\imunidata\backend\config\DataLoader.class
+com\imunidata\backend\controller\RegistroVacinacaoController.class
+com\imunidata\backend\repository\RegistroVacinacaoRepository.class

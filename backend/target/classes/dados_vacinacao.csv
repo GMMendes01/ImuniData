@@ -1,0 +1,17 @@
+municipio,estado,vacina,dose,quantidadeAplicada,dataRegistro
+São Paulo,SP,BCG,1ª,1500,01/03/2024
+Rio de Janeiro,RJ,BCG,1ª,1200,02/03/2024
+Belo Horizonte,MG,BCG,1ª,900,03/03/2024
+São Paulo,SP,Gripe,1ª,5000,01/03/2024
+São Paulo,SP,Gripe,2ª,4500,15/03/2024
+Curitiba,PR,Gripe,1ª,3000,02/03/2024
+Porto Alegre,RS,Gripe,1ª,2500,03/03/2024
+São Paulo,SP,Covid-19,1ª,8000,01/03/2024
+Rio de Janeiro,RJ,Covid-19,1ª,6000,02/03/2024
+Salvador,BA,Covid-19,1ª,4000,03/03/2024
+São Paulo,SP,Covid-19,2ª,7500,15/03/2024
+Rio de Janeiro,RJ,Covid-19,2ª,5500,16/03/2024
+Brasília,DF,Hepatite B,1ª,2000,05/03/2024
+Fortaleza,CE,Hepatite B,1ª,1800,06/03/2024
+São Paulo,SP,DTP,1ª,4000,10/03/2024
+São Paulo,SP,DTP,2ª,3800,24/03/2024
