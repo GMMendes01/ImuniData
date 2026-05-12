@@ -2,7 +2,7 @@
 
 Sistema Full Stack para monitoramento e análise de dados de vacinação.
 
-## 📋 Dicionário de Dados
+##  Dicionário de Dados
 
 ### Entidade: RegistroVacinacao
 
@@ -16,7 +16,7 @@ Sistema Full Stack para monitoramento e análise de dados de vacinação.
 | quantidadeAplicada | Integer | Número de doses aplicadas |
 | dataRegistro | LocalDate | Data da aplicação no formato dd/mm/aaaa |
 
-## 🛣️ Mapeamento de Rotas API
+##  Mapeamento de Rotas API
 
 | Método | Rota | Descrição | Status |
 |--------|------|-----------|--------|
